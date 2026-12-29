@@ -37,3 +37,14 @@
     window.location.href = `mailto:tundeadedeji98@gmail.com?subject=${subject}&body=${body}`;
   });
 })();
+
+// Tunde Tech logo intro
+document.addEventListener("DOMContentLoaded", () => {
+  const intro = document.getElementById("logo-intro");
+
+  if (intro) {
+    setTimeout(() => {
+      intro.remove();
+    }, 3600);
+  }
+});
